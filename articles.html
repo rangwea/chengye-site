@@ -3,16 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="浏览澄野的技术笔记、阅读和日常文章。">
-  <meta name="theme-color" content="#f8f9f4">
-  <title>文章 · 澄野</title>
+  <meta name="description" content="浏览乌耳的散文。">
+  <meta name="theme-color" content="#f3f6f8">
+  <title>文章 · 乌耳</title>
   <link rel="stylesheet" href="assets/style.css">
   <script src="assets/articles.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">跳到正文</a>
   <header class="site-header shell">
-    <a class="brand" href="index.html" aria-label="澄野首页"><span class="brand-mark" aria-hidden="true">✳</span><span>澄野</span></a>
+    <a class="brand" href="index.html" aria-label="乌耳首页"><span class="brand-mark" aria-hidden="true">✳</span><span>乌耳</span></a>
     <nav aria-label="主导航"><a href="index.html">首页</a><a href="articles.html" aria-current="page">文章</a><a href="software.html">软件</a><a href="about.html">关于我</a></nav>
   </header>
   <main id="main" class="shell">
@@ -20,49 +20,37 @@
     <section class="listing">
       <header class="listing-heading">
         <h1>文章</h1>
-        <p>技术笔记、读书摘记，还有偶尔想写下来的日常。</p>
+        <p>散文。</p>
       </header>
       <div class="filters" role="group" aria-label="按文章分类筛选" hidden>
         <button type="button" data-filter="all" aria-pressed="true">全部</button>
-        <button type="button" data-filter="tech" aria-pressed="false">技术</button>
-        <button type="button" data-filter="reading" aria-pressed="false">阅读</button>
-        <button type="button" data-filter="life" aria-pressed="false">日常</button>
+        <button type="button" data-filter="wechat" aria-pressed="false">散文</button>
       </div>
       <p class="visually-hidden" role="status" id="article-status"></p>
       <div class="article-list">
-        <details class="article" data-category="tech">
-          <summary>
-            <div><span class="category">技术</span><h2>给个人网站减一点负</h2><p>从一个 HTML 文件开始，想清楚哪些功能值得留下。</p></div>
-            <span class="round-arrow disclosure" aria-hidden="true"></span>
-          </summary>
-          <div class="article-body"><p>个人网站可以从几个能直接打开的页面开始。把导航、正文和样式准备好，再用手机读一遍，往往就能发现下一步真正需要做什么。只有当维护内容成了负担，再考虑引入模板或构建工具。</p></div>
-        </details>
-        <details class="article" data-category="life">
-          <summary>
-            <div><span class="category">日常</span><h2>傍晚走一条没走过的路</h2><p>关于一次没有目的地的散步。</p></div>
-            <span class="round-arrow disclosure" aria-hidden="true"></span>
-          </summary>
-          <div class="article-body"><p>下班后没有照例拐进地铁站，而是沿着河走了十分钟。河边有一排刚亮起来的路灯，有人在练习抛竿。平时从桥上经过，只看见一条线，那天才知道河岸上有这样一段慢一点的生活。</p></div>
-        </details>
-        <details class="article" data-category="reading">
-          <summary>
-            <div><span class="category">阅读</span><h2>在书页边上留一句话</h2><p>记阅读笔记时，我更在意自己为什么停下来。</p></div>
-            <span class="round-arrow disclosure" aria-hidden="true"></span>
-          </summary>
-          <div class="article-body"><p>遇到喜欢的句子时，我会先写下它让我想起了什么。隔几个月再看，原句未必还那么打动人，旁边那行潦草的字却常常帮我想起当时在读什么、在想什么。</p></div>
-        </details>
-        <details class="article" data-category="tech">
-          <summary>
-            <div><span class="category">技术</span><h2>写一个顺手的小脚本</h2><p>把重复做的事交给脚本之前，先记下自己到底在重复什么。</p></div>
-            <span class="round-arrow disclosure" aria-hidden="true"></span>
-          </summary>
-          <div class="article-body"><p>写脚本前，先用一组真实文件手动走一遍流程。我会记下输入是什么、哪些文件应当跳过、成功时应该看到什么。第一版只列出拟执行的操作，确认几次后，再让它真的改动文件。</p></div>
-        </details>
+        <div class="article" data-category="wechat">
+          <a class="article-link" href="article-humor.html">
+            <div><span class="category">散文</span><h2>谈幽默</h2><p><time datetime="2020-03-30T08:00:00+08:00">2020年3月30日</time> · 乌耳 · 妄人集</p></div>
+            <span class="round-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+        <div class="article" data-category="wechat">
+          <a class="article-link" href="article-up-in-the-air.html">
+            <div><span class="category">散文</span><h2>在云端——关于人生的旅程</h2></div>
+            <span class="round-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+        <div class="article" data-category="wechat">
+          <a class="article-link" href="article-yiren.html">
+            <div><span class="category">散文</span><h2>伊人，伊人</h2></div>
+            <span class="round-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
       </div>
     </section>
   </main>
   <footer class="site-footer shell">
-    <span>© 2026 澄野</span>
+    <span>© 2026 乌耳</span>
   </footer>
 </body>
 </html>
